@@ -1,0 +1,14 @@
+torch
+torchvision
+torchmetrics
+lightning
+transformers
+scikit-learn
+scikit-image
+scipy
+pandas
+numpy
+matplotlib
+opencv-python
+tqdm
+Pillow
